@@ -19,12 +19,12 @@
 
 ## ⚠️ To play Call of Pripyat, place
 ```
-levels localization mp patches resources
+levels/ localization/ mp/ patches/ resources/
 ```
 ### inside `~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/_appdata_/`
 ## ⚠️ To play Clear Sky, place
 ```
-languages(GOG version place /support/add/xenglish.db inside /languages/En/) levels localization mp patches resources
+languages(GOG version place /support/add/xenglish.db inside /languages/En/) levels/ localization/ mp/ patches/ resources/
 ```
 ### inside `~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Clear Sky/` and use `-cs` flag
 
